@@ -1,0 +1,7 @@
+crewai<1.14.4
+crewai-tools
+yfinance
+google-search-results
+litellm
+streamlit
+fastapi
